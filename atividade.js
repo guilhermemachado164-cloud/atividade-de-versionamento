@@ -1,5 +1,7 @@
 
-const quantidade=67,unidade=29
+const quantidade=67,unidade=29;
 
-console.log(quantidade,unidade)
+let valor=quantidade*unidade;
+
+console.log(valor);
 
