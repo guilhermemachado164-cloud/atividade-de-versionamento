@@ -1,5 +1,5 @@
 
-const quantidade=5,unidade=100,desconto=10;
+const quantidade=5,unidade=10,desconto=10;
 
 let valor=quantidade*unidade;
 
@@ -9,10 +9,13 @@ console.log(valor);
         {
         let valordescontado = valor/(100/desconto);
         console.log(valordescontado)
+        let valorfinal=valor-valordescontado
+        console.log(valorfinal)
         }
 
     else if(valor <= 100)
     {
-        let valordescontado = 0
-        console.log(valordescontado)
+        let valordescontado = 0;
+        console.log(valordescontado);
     }
+    
